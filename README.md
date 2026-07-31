@@ -73,6 +73,12 @@ O painel foi montado com tabelas dinâmicas e gráficos dinâmicos conectados po
 - Formatação condicional e formatação de números monetários
 - Organização em abas separadas (dados brutos, cadastro, metas, cálculos e apresentação)
 
+## 🎥 Demonstração
+
+Assista à demonstração do dashboard:
+
+https://youtu.be/k3qAwfXA6uQ
+
 ## 📁 Estrutura do repositório
 
 ```
@@ -96,3 +102,4 @@ Estou migrando de carreira, saindo da área de vendas para tecnologia, com foco 
 
 - LinkedIn: [linkedin.com/in/gabriel-almeida-258453364](https://www.linkedin.com/in/gabriel-almeida-258453364)
 - GitHub: [github.com/GabrielJalmeida](https://github.com/GabrielJalmeida)
+
