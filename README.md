@@ -79,6 +79,8 @@ Assista à demonstração do dashboard:
 
 https://youtu.be/k3qAwfXA6uQ
 
+![Demonstração do Dashboard](imagens/dashboard.gif)
+
 ## 📁 Estrutura do repositório
 
 ```
