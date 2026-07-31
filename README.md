@@ -88,6 +88,7 @@ https://youtu.be/k3qAwfXA6uQ
 ├── Vendas_Materiais_Construcao_2025.xlsx
 └── imagens/
     ├── dashboard.png
+    ├── dashboard.gif
     ├── limpeza1.png
     └── limpeza2.png
 ```
