@@ -1,87 +1,87 @@
-# 📊 Dashboard de Vendas — Materiais de Construção (2025)
+# 📊 Sales Dashboard — Construction Materials (2025)
 
-Análise e dashboard interativo desenvolvido 100% em **Excel**, a partir de uma base de vendas de uma loja de materiais de construção ao longo de 2025. O projeto cobre todo o fluxo de trabalho: organização e tratamento dos dados, criação de tabelas dinâmicas e construção de um painel gerencial para acompanhar faturamento, lucro, canais de venda e desempenho de equipe.
+Analysis and interactive dashboard developed 100% in **Excel**, from a sales database of a construction materials store throughout 2025. The project covers the entire workflow: organization and treatment of the data, creation of pivot tables and construction of a management dashboard to track revenue, profit, sales channels and team performance.
 
-Fiz esse projeto como parte da minha transição de carreira para a área de dados/tecnologia, aplicando na prática o Excel que uso no dia a dia (venho da área de vendas, então relatórios e planilhas sempre fizeram parte da minha rotina) em um case mais estruturado, com um pipeline claro de dados brutos → dados tratados → dashboard.
+I made this project as part of my career transition into the data/technology field, applying in practice the Excel I use in my day-to-day work (I come from the sales field, so reports and spreadsheets have always been part of my routine) in a more structured case, with a clear pipeline of raw data → treated data → dashboard.
 
-## 🖼️ Preview do Dashboard
+## 🖼️ Dashboard Preview
 
-![Dashboard de Vendas](imagens/dashboard.png)
+![Sales Dashboard](imagens/dashboard.png)
 
-## 🎯 Objetivo
+## 🎯 Objective
 
-Simular a rotina de um analista dentro de uma empresa do setor de construção civil: consolidar milhares de lançamentos de vendas, transformar isso em indicadores confiáveis e entregar um painel que qualquer gestor consiga interpretar em poucos segundos — sem precisar mexer em fórmula nenhuma.
+Simulate the routine of an analyst inside a company in the construction sector: consolidate thousands of sales entries, turn that into reliable indicators and deliver a dashboard that any manager can interpret in a few seconds — without needing to touch any formula.
 
-## 🗂️ Estrutura da base de dados
+## 🗂️ Database structure
 
-A planilha `Vendas_Materiais_Construcao_2025.xlsx` está organizada em 5 abas:
+The `Vendas_Materiais_Construcao_2025.xlsx` spreadsheet is organized into 5 tabs:
 
-| Aba | Conteúdo |
+| Tab | Content |
 |---|---|
-| `Vendas_2025` | Base bruta de transações (7.493 vendas, 19 colunas) |
-| `Produtos` | Cadastro de produtos, categorias, fornecedores e preços/custos médios |
-| `Metas` | Metas mensais de faturamento, lucro e quantidade vendida |
-| `Tabelas_Dinamicas` | Tabelas dinâmicas de apoio (por vendedor, produto, cidade, canal, categoria) |
-| `DashBoard` | Painel final, com KPIs, gráficos e segmentações de dados (slicers) |
+| `Vendas_2025` | Raw transaction database (7.493 sales, 19 columns) |
+| `Produtos` | Product registry, categories, suppliers and average prices/costs |
+| `Metas` | Monthly revenue, profit and quantity sold targets |
+| `Tabelas_Dinamicas` | Supporting pivot tables (by salesperson, product, city, channel, category) |
+| `DashBoard` | Final dashboard, with KPIs, charts and data slicers |
 
-Colunas da base bruta: data da venda, mês/ano, código e nome do produto, categoria e subcategoria, fornecedor, cidade e estado, vendedor, canal de venda, quantidade vendida, preço e custo unitário, lucro unitário e total, e forma de pagamento.
+Raw database columns: sale date, month/year, product code and name, category and subcategory, supplier, city and state, salesperson, sales channel, quantity sold, unit price and cost, unit and total profit, and payment method.
 
-## 🧹 Tratamento dos dados
+## 🧹 Data treatment
 
-Antes de ir para as tabelas dinâmicas, os dados brutos passaram por uma etapa de limpeza e padronização, já que vêm de lançamentos manuais e apresentam inconsistências comuns nesse tipo de base:
+Before going to the pivot tables, the raw data went through a cleaning and standardization step, since they come from manual entries and present inconsistencies common in this type of database:
 
-- Padronização de texto (capitalização de cidades, categorias e formas de pagamento, remoção de espaços extras)
-- Unificação do formato de datas
-- Conversão de campos numéricos e monetários para os tipos corretos
-- Padronização dos nomes de produtos e categorias, alinhando com o cadastro da aba `Produtos`
-- Verificação de duplicidades e valores ausentes
+- Text standardization (capitalization of cities, categories and payment methods, removal of extra spaces)
+- Unification of the date format
+- Conversion of numeric and monetary fields to the correct types
+- Standardization of product and category names, aligning with the registry in the `Produtos` tab
+- Checking for duplicates and missing values
 
-**Antes:**
-![Antes do tratamento](imagens/limpeza1.png)
+**Before:**
+![Before treatment](imagens/limpeza1.png)
 
-**Depois:**
-![Depois do tratamento](imagens/limpeza2.png)
+**After:**
+![After treatment](imagens/limpeza2.png)
 
-## 📈 O que o dashboard mostra
+## 📈 What the dashboard shows
 
-O painel foi montado com tabelas dinâmicas e gráficos dinâmicos conectados por segmentações de dados (Mês, Estado, Vendedor e Canal de Venda), permitindo filtrar tudo ao mesmo tempo:
+The dashboard was built with pivot tables and pivot charts connected by data slicers (Month, State, Salesperson and Sales Channel), allowing everything to be filtered at the same time:
 
-- **Lucro Bruto** (indicador principal, com margem sobre o faturamento)
-- **Lucro Líquido por Mês (2025)** — evolução mensal
-- **Lucro Líquido por Estado** — comparação entre os 6 estados atendidos
-- **Lucro Líquido por Canal de Venda** — Loja Física, Site e WhatsApp
-- **Top 10 Produtos Mais Vendidos** (por quantidade)
-- **Top 5 Cidades por Lucro Líquido**
-- **Top 10 Vendedores por Lucro Líquido**
+- **Gross Profit** (main indicator, with margin over revenue)
+- **Net Profit by Month (2025)** — monthly evolution
+- **Net Profit by State** — comparison among the 6 states served
+- **Net Profit by Sales Channel** — Loja Física, Site and WhatsApp
+- **Top 10 Best-Selling Products** (by quantity)
+- **Top 5 Cities by Net Profit**
+- **Top 10 Salespeople by Net Profit**
 
-## 🔎 Principais insights (ano de 2025)
+## 🔎 Main insights (year 2025)
 
-- **Faturamento total:** R$ 10.999.926,55
-- **Lucro total:** R$ 4.401.130,15 (margem média de ~40%)
-- **Quantidade total vendida:** 1.072.089 unidades, em 7.493 vendas
-- **Categoria mais lucrativa:** Telhas, seguida por Blocos e Cimento
-- **Estado com maior lucro:** São Paulo, seguido por Paraná e Minas Gerais
-- **Canal mais lucrativo:** Loja Física, à frente de WhatsApp e Site
-- **Melhor vendedor do ano:** Carlos Mendes
+- **Total revenue:** R$ 10.999.926,55
+- **Total profit:** R$ 4.401.130,15 (average margin of ~40%)
+- **Total quantity sold:** 1.072.089 units, in 7.493 sales
+- **Most profitable category:** Telhas, followed by Blocos and Cimento
+- **State with the highest profit:** São Paulo, followed by Paraná and Minas Gerais
+- **Most profitable channel:** Loja Física, ahead of WhatsApp and Site
+- **Best salesperson of the year:** Carlos Mendes
 
-## 🛠️ Técnicas e recursos utilizados
+## 🛠️ Techniques and resources used
 
-- Tabelas Dinâmicas (Pivot Tables)
-- Gráficos Dinâmicos (linha, barras, pizza)
-- Segmentação de Dados (Slicers) conectada a múltiplas tabelas dinâmicas
-- Fórmulas de consolidação e apoio (SOMASE/SOMASES, PROCV/ÍNDICE+CORRESP)
-- Formatação condicional e formatação de números monetários
-- Organização em abas separadas (dados brutos, cadastro, metas, cálculos e apresentação)
+- Pivot Tables (Pivot Tables)
+- Pivot Charts (line, bars, pie)
+- Data Slicers (Slicers) connected to multiple pivot tables
+- Consolidation and support formulas (SOMASE/SOMASES, PROCV/ÍNDICE+CORRESP)
+- Conditional formatting and monetary number formatting
+- Organization in separate tabs (raw data, registry, targets, calculations and presentation)
 
-## 🎥 Demonstração
+## 🎥 Demo
 
-Assista à demonstração do dashboard:
+Watch the dashboard demo:
 
 https://youtu.be/k3qAwfXA6uQ
 
-![Demonstração do Dashboard](imagens/dashboard.gif)
+![Dashboard Demo](imagens/dashboard.gif)
 
-## 📁 Estrutura do repositório
+## 📁 Repository structure
 
 ```
 ├── README.md
@@ -93,15 +93,15 @@ https://youtu.be/k3qAwfXA6uQ
     └── limpeza2.png
 ```
 
-## 🚀 Como usar
+## 🚀 How to use
 
-1. Baixe o arquivo `Vendas_Materiais_Construcao_2025.xlsx`
-2. Abra no Excel (recomendado Excel 2016 ou superior, para suporte completo a segmentações de dados)
-3. Vá até a aba `DashBoard` e use os filtros (Mês, Estado, Vendedor, Canal de Venda) para explorar os dados
+1. Download the `Vendas_Materiais_Construcao_2025.xlsx` file
+2. Open it in Excel (Excel 2016 or higher recommended, for full support for data slicers)
+3. Go to the `DashBoard` tab and use the filters (Month, State, Salesperson, Sales Channel) to explore the data
 
-## 👤 Sobre mim
+## 👤 About me
 
-Estou migrando de carreira, saindo da área de vendas para tecnologia, com foco em desenvolvimento. Esse projeto faz parte do meu portfólio de estudos, aplicando ferramentas que já domino (Excel) em análises mais estruturadas.
+I am migrating careers, leaving the sales field for technology, with a focus on development. This project is part of my study portfolio, applying tools I already master (Excel) in more structured analyses.
 
 - LinkedIn: [linkedin.com/in/gabriel-almeida-258453364](https://www.linkedin.com/in/gabriel-almeida-258453364)
 - GitHub: [github.com/GabrielJalmeida](https://github.com/GabrielJalmeida)
